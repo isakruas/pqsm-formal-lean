@@ -1,0 +1,6 @@
+name = "pqsm"
+version = "0.1.0"
+defaultTargets = ["Pqsm"]
+
+[[lean_lib]]
+name = "Pqsm"
